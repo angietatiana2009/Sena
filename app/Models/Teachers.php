@@ -14,9 +14,9 @@ class Teachers extends Model
         return $this->belongsTo("App\Models\Areas");
     }
 
-    public function trainnigCenter()
+    public function trainingCenter()
     {
-        return $this->belongsTo("App\Models\Trainnig_Centers");
+        return $this->belongsTo("App\Models\Training_Centers");
     }
 
     public function Courses()
